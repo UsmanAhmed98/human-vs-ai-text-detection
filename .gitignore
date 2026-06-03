@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb.bak
+
+# Large model files (re-train to regenerate)
+models/
+*.pt
+*.bin
+*.safetensors
+
+# Large data files (re-run notebooks 01-02 to regenerate)
+data/raw/
+data/processed/
+*.csv
+!results/*.csv
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
